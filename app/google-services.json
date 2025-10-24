@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "548923632903",
+    "project_id": "checklist-budi",
+    "storage_bucket": "checklist-budi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:548923632903:android:92ef81677a4700cd86e9a2",
+        "android_client_info": {
+          "package_name": "com.example.checklist_budi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDKqNT2NALAEjwk78bZAwL4Ysnnoo8EqM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
